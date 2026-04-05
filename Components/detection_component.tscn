@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://c67cd2i7tpgd2"]
+
+[ext_resource type="PackedScene" uid="uid://c1gnrwlkn56c0" path="res://Components/area_component.tscn" id="1_ukmwm"]
+[ext_resource type="Script" uid="uid://do0dp2errao03" path="res://Components/Scripts/detection_component.gd" id="2_hv68r"]
+
+[node name="DetectionComponent" type="Node2D"]
+script = ExtResource("2_hv68r")
+
+[node name="AreaComponent" parent="." instance=ExtResource("1_ukmwm")]

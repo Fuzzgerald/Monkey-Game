@@ -1,0 +1,34 @@
+[gd_scene load_steps=10 format=3 uid="uid://ieh7idlm2d7i"]
+
+[ext_resource type="PackedScene" uid="uid://bw243b0jmyita" path="res://Components/stage_component.tscn" id="1_epypp"]
+[ext_resource type="Script" uid="uid://ymypgj67l182" path="res://Components/Stages/stage_effect.gd" id="2_0hol4"]
+[ext_resource type="Script" uid="uid://c4rwk22fa4jnu" path="res://Components/Stages/unit_stage.gd" id="3_q6r6c"]
+[ext_resource type="PackedScene" uid="uid://bkwhjwxylwdi8" path="res://Components/health_component.tscn" id="4_0hol4"]
+[ext_resource type="Script" uid="uid://c55kajnvb86nq" path="res://Components/Stages/stage_transition.gd" id="4_kdubu"]
+[ext_resource type="PackedScene" uid="uid://c0tfdqu03f1j1" path="res://Components/movement_component.tscn" id="5_q6r6c"]
+
+[sub_resource type="Resource" id="Resource_kdubu"]
+script = ExtResource("2_0hol4")
+value = null
+metadata/_custom_type_script = "uid://ymypgj67l182"
+
+[sub_resource type="Resource" id="Resource_d21ai"]
+script = ExtResource("3_q6r6c")
+effects = Array[ExtResource("2_0hol4")]([SubResource("Resource_kdubu")])
+metadata/_custom_type_script = "uid://c4rwk22fa4jnu"
+
+[sub_resource type="Resource" id="Resource_rj586"]
+script = ExtResource("4_kdubu")
+value = null
+metadata/_custom_type_script = "uid://c55kajnvb86nq"
+
+[node name="Node2D" type="Node2D"]
+
+[node name="StageComponent" parent="." instance=ExtResource("1_epypp")]
+stages = Array[Object]([SubResource("Resource_d21ai")])
+transitions = Array[ExtResource("4_kdubu")]([SubResource("Resource_rj586")])
+
+[node name="HealthComponent" parent="." instance=ExtResource("4_0hol4")]
+
+[node name="MovementComponent" parent="." node_paths=PackedStringArray("parent") instance=ExtResource("5_q6r6c")]
+parent = NodePath("..")

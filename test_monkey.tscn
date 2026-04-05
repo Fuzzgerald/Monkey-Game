@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://ds06uqm1kpirf"]
+
+[ext_resource type="PackedScene" uid="uid://c0tfdqu03f1j1" path="res://Components/movement_component.tscn" id="1_vpfck"]
+[ext_resource type="Texture2D" uid="uid://denq6nc3ory3o" path="res://Sprites/Temp Characters.png" id="2_tg0is"]
+[ext_resource type="PackedScene" uid="uid://c67cd2i7tpgd2" path="res://Components/detection_component.tscn" id="4_3056i"]
+
+[node name="TestMonkey" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-12, -12)
+texture = ExtResource("2_tg0is")
+hframes = 3
+vframes = 2
+
+[node name="MovementComponent" parent="." instance=ExtResource("1_vpfck")]
+base_speed = 3.0
+
+[node name="DetectionComponent" parent="." instance=ExtResource("4_3056i")]
+sort_type = 1
+right_range = 0.5
+left_range = -1.5

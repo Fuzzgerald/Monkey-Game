@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://ieh7idlm2d7i"]
+
+[ext_resource type="PackedScene" uid="uid://c1gnrwlkn56c0" path="res://Components/area_component.tscn" id="2_epypp"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="AreaComponent" parent="." instance=ExtResource("2_epypp")]
+forward_range = -1.0
+backward_range = -3.0

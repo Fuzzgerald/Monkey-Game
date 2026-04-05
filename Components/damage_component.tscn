@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://cm2oqpvcbml3e"]
+
+[ext_resource type="PackedScene" uid="uid://c67cd2i7tpgd2" path="res://Components/detection_component.tscn" id="1_ipmha"]
+[ext_resource type="Script" uid="uid://bl1my5ge0w5xm" path="res://Components/Scripts/damage_component.gd" id="2_bn2ib"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bn2ib"]
+size = Vector2(0, 16)
+
+[node name="DamageComponent" instance=ExtResource("1_ipmha")]
+script = ExtResource("2_bn2ib")
+damage = 0
+total_pierce = 0
+
+[node name="CollisionShape2D" parent="Area2D" index="0"]
+shape = SubResource("RectangleShape2D_bn2ib")
+debug_color = Color(1, 0, 0, 0.41960785)

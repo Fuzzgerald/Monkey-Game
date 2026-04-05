@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://84h04xu3rsii"]
+
+[ext_resource type="Texture2D" uid="uid://0ofu2md4rae4" path="res://Sprites/Temp Background.png" id="1_hvrmm"]
+[ext_resource type="PackedScene" uid="uid://ds06uqm1kpirf" path="res://test_monkey.tscn" id="2_t5hny"]
+[ext_resource type="PackedScene" uid="uid://jw3fdppt1x6u" path="res://test_enemy.tscn" id="3_q2s6p"]
+
+[node name="Stage" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(240, 135)
+texture = ExtResource("1_hvrmm")
+
+[node name="Test" parent="." instance=ExtResource("2_t5hny")]
+position = Vector2(24, 192)
+
+[node name="TestEnemy" parent="." instance=ExtResource("3_q2s6p")]
+position = Vector2(96, 192)
+
+[node name="TestEnemy2" parent="." instance=ExtResource("3_q2s6p")]
+position = Vector2(176, 192)
+
+[node name="TestEnemy3" parent="." instance=ExtResource("3_q2s6p")]
+position = Vector2(240, 192)

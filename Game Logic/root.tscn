@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://d2aaviike21b4"]
+
+[ext_resource type="PackedScene" uid="uid://84h04xu3rsii" path="res://Stage Elements/stage.tscn" id="1_mfygt"]
+
+[node name="Root" type="Node2D"]
+
+[node name="Stage" parent="." instance=ExtResource("1_mfygt")]
